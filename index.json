@@ -1,0 +1,163 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Local test index",
+    "zh": "本地测试索引"
+  },
+  "description": {
+    "en": "A locally served index used to try the Discover tab.",
+    "zh": "一个本地托管的索引，用来试用「发现」标签页。"
+  },
+  "metadata": {
+    "categories": {
+      "experimental": {
+        "title": {
+          "en": "Experimental",
+          "zh": "实验性"
+        }
+      }
+    },
+    "labels": {
+      "official": {
+        "title": {
+          "en": "Official",
+          "zh": "官方"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@deepseek-ai/dsh-experimental-terminal-bundle",
+      "title": {
+        "en": "Terminals",
+        "zh": "侧栏终端"
+      },
+      "description": {
+        "en": "Let the agent run long-lived commands in terminals you can watch in the sidebar.",
+        "zh": "在侧栏里打开可观察的终端，让 Agent 在长驻会话中跑命令。"
+      },
+      "author": "DeepSeek",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness/tree/main/packages/experimental/terminal-bundle",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/terminal-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": [
+          "terminal",
+          "shell",
+          "experimental"
+        ],
+        "labels": [
+          "official"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007106,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.4",
+          "publishTimestamp": 1794934306,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-session-search",
+      "title": {
+        "en": "Session search",
+        "zh": "会话搜索"
+      },
+      "description": {
+        "en": "Give agents tools to search and read earlier sessions from the current workspace.",
+        "zh": "让 Agent 检索并读取当前工作区中更早的会话。"
+      },
+      "author": "DeepSeek",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness/tree/main/packages/experimental/session-search",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/session-search"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": [
+          "session",
+          "search",
+          "experimental"
+        ],
+        "labels": [
+          "official"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007120,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.4",
+          "publishTimestamp": 1794934325,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
+      "title": {
+        "en": "DSH badge",
+        "zh": "DSH 徽标"
+      },
+      "description": {
+        "en": "Let agents add a “powered by dsh” badge to documents, pull requests, and other outputs.",
+        "zh": "提供一个「powered by dsh」徽标技能，用于文档和 PR。"
+      },
+      "author": "DeepSeek",
+      "homepage": "https://github.com/deepseek-ai/deepseek-harness/tree/main/packages/experimental/badge-skill-bundle",
+      "repository": {
+        "url": "https://github.com/deepseek-ai/deepseek-harness",
+        "directory": "packages/experimental/badge-skill-bundle"
+      },
+      "metadata": {
+        "category": "experimental",
+        "keywords": [
+          "badge",
+          "skill",
+          "experimental"
+        ],
+        "labels": [
+          "official"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007012,
+          "source": {
+            "type": "npm"
+          }
+        },
+        {
+          "version": "0.2.2-rc.4",
+          "publishTimestamp": 1794934163,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    }
+  ]
+}
