@@ -5,8 +5,8 @@
     "zh": "本地测试索引"
   },
   "description": {
-    "en": "A locally served index used to try the Discover tab.",
-    "zh": "一个本地托管的索引，用来试用「发现」标签页。"
+    "en": "A small index of installable DSH bundles, served from GitHub Pages.",
+    "zh": "一份可安装的 DSH 组合包小索引，由 GitHub Pages 托管。"
   },
   "metadata": {
     "categories": {
@@ -15,6 +15,12 @@
           "en": "Experimental",
           "zh": "实验性"
         }
+      },
+      "community": {
+        "title": {
+          "en": "Community",
+          "zh": "社区"
+        }
       }
     },
     "labels": {
@@ -22,6 +28,12 @@
         "title": {
           "en": "Official",
           "zh": "官方"
+        }
+      },
+      "community": {
+        "title": {
+          "en": "Community",
+          "zh": "社区"
         }
       }
     }
@@ -155,6 +167,45 @@
           "publishTimestamp": 1794934163,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-better-sidebar",
+      "title": {
+        "en": "Better Sidebar",
+        "zh": "侧边栏增强"
+      },
+      "description": {
+        "en": "Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left). Also exposes a service other plugins use to register sidebar tabs and file viewers",
+        "zh": "每个会话独立的一列：文件树、编辑器、变更、任务与侧边聊天；并提供其他插件可用的侧栏标签与文件查看器服务。"
+      },
+      "homepage": "https://github.com/omdsh-dev/DSH-better-sidebar",
+      "repository": {
+        "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
+      },
+      "metadata": {
+        "category": "community",
+        "keywords": [
+          "sidebar",
+          "file tree",
+          "editor",
+          "community"
+        ],
+        "labels": [
+          "community"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.33.0",
+          "publishTimestamp": 1795508546,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0"
           }
         }
       ]

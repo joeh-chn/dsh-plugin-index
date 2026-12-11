@@ -18,6 +18,7 @@ DSH 插件市场（格式 1）的本地测试索引，用于在 DSH Web 的「�
 | `@deepseek-ai/dsh-experimental-terminal-bundle` | 0.2.2-rc.5、0.2.2-rc.4 |
 | `@deepseek-ai/dsh-experimental-session-search` | 0.2.2-rc.5、0.2.2-rc.4 |
 | `@deepseek-ai/dsh-experimental-badge-skill-bundle` | 0.2.2-rc.5、0.2.2-rc.4 |
+| `dsh-better-sidebar`（社区） | 0.33.0 |
 
 版本号和 `publishTimestamp` 取自 npm registry 的真实发布时间。
 
