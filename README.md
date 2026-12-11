@@ -6,8 +6,8 @@ DSH 插件市场（格式 1）的本地测试索引，用于在 DSH Web 的「�
 
 在「发现」→「管理索引源…」中添加以下任一地址：
 
-- raw：`https://raw.githubusercontent.com/<你的账号>/dsh-plugin-index/main/index.json`
-- GitHub Pages：`https://<你的账号>.github.io/dsh-plugin-index/index.json`（需在仓库 Settings → Pages 里选择 `main` 分支的 `/ (root)`）
+- GitHub Pages（推荐，返回 `application/json`）：`https://joeh-chn.github.io/dsh-plugin-index/index.json`
+- raw：`https://raw.githubusercontent.com/joeh-chn/dsh-plugin-index/main/index.json`
 
 ## 内容
 
